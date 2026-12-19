@@ -1,0 +1,4 @@
+# Services/PNC | 2 rules
+payload:
+  - 'DOMAIN,participant.pncbenefitplus.com'
+  - 'DOMAIN-SUFFIX,pnc.com'

@@ -1,0 +1,3 @@
+# Services/VaroBank | 1 rules
+payload:
+  - 'DOMAIN-SUFFIX,varomoney.com'

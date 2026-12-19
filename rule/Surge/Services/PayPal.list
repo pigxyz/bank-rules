@@ -1,0 +1,3 @@
+# Services/PayPal | 2 rules
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com

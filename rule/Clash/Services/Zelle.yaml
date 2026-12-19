@@ -1,0 +1,4 @@
+# Services/Zelle | 2 rules
+payload:
+  - 'DOMAIN,www.zelle.com'
+  - 'DOMAIN-SUFFIX,zellepay.com'

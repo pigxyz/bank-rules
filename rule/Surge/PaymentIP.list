@@ -1,0 +1,15 @@
+# PaymentIP | 14 rules
+IP-CIDR,63.146.102.0/26,no-resolve
+IP-CIDR,64.4.240.0/21,no-resolve
+IP-CIDR,64.4.248.0/22,no-resolve
+IP-CIDR,66.211.168.0/22,no-resolve
+IP-CIDR,91.243.72.0/23,no-resolve
+IP-CIDR,159.242.240.0/21,no-resolve
+IP-CIDR,173.0.80.0/20,no-resolve
+IP-CIDR,184.105.251.192/26,no-resolve
+IP-CIDR,185.177.52.0/22,no-resolve
+IP-CIDR,192.160.215.0/24,no-resolve
+IP-CIDR,198.54.216.0/23,no-resolve
+IP-CIDR,204.109.13.0/24,no-resolve
+IP-CIDR,205.219.64.0/26,no-resolve
+IP-CIDR,209.117.187.192/26,no-resolve

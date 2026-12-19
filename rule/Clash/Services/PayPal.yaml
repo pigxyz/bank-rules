@@ -1,0 +1,4 @@
+# Services/PayPal | 2 rules
+payload:
+  - 'DOMAIN-SUFFIX,paypal.com'
+  - 'DOMAIN-SUFFIX,paypalobjects.com'

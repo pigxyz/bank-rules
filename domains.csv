@@ -1,0 +1,44 @@
+group,service,domain,example
+USBank,Chase,chase.com,secure.chase.com
+USBank,Bank of America,bankofamerica.com,secure.bankofamerica.com
+USBank,Wells Fargo,wellsfargo.com,www.wellsfargo.com
+USBank,Citi,citi.com,online.citi.com
+USBank,U.S. Bank,usbank.com,www.usbank.com
+USBank,Capital One,capitalone.com,www.capitalone.com
+USBank,PNC,pnc.com,www.pnc.com
+USBank,Truist,truist.com,www.truist.com
+USBank,Citizens Bank,citizensbank.com,www.citizensbank.com
+USBank,Fifth Third Bank,53.com,www.53.com
+USBank,KeyBank,key.com,www.key.com
+USBank,Regions Bank,regions.com,www.regions.com
+USBank,Schwab Bank,schwabbank.com,www.schwabbank.com
+USBank,Ally,ally.com,www.ally.com
+USBank,SoFi,sofi.com,www.sofi.com
+USBank,Marcus,marcus.com,www.marcus.com
+USBank,Axos Bank,axosbank.com,www.axosbank.com
+USBank,Varo Bank,varomoney.com,www.varomoney.com
+USBank,American Express,americanexpress.com,www.americanexpress.com
+USBank,Discover,discover.com,www.discover.com
+Payment,PayPal,paypal.com,www.paypal.com
+Payment,PayPal,paypalobjects.com,www.paypalobjects.com
+Payment,Wise,wise.com,wise.com
+Payment,Wise,transferwise.com,transferwise.com
+Payment,Payoneer,payoneer.com,www.payoneer.com
+Payment,Revolut,revolut.com,www.revolut.com
+Payment,Airwallex,airwallex.com,www.airwallex.com
+Payment,Remitly,remitly.com,www.remitly.com
+Payment,Western Union,westernunion.com,www.westernunion.com
+Payment,Venmo,venmo.com,venmo.com
+Payment,Zelle,zellepay.com,www.zellepay.com
+Payment,Cash App,cash.app,cash.app
+HKBank,HSBC Hong Kong,hsbc.com.hk,www.hsbc.com.hk
+HKBank,Bank of China Hong Kong,bochk.com,www.bochk.com
+HKBank,Hang Seng Bank,hangseng.com,www.hangseng.com
+HKBank,DBS Hong Kong,dbs.com.hk,www.dbs.com.hk
+HKBank,CMB Wing Lung Bank,cmbwinglungbank.com,www.cmbwinglungbank.com
+HKBank,ZA Bank,bank.za.group,bank.za.group
+HKBank,Mox,mox.com,mox.com
+HKBank,livi bank,livibank.com,www.livibank.com
+HKBank,BEA,hkbea.com,www.hkbea.com
+HKBank,ICBC Asia,icbcasia.com,www.icbcasia.com
+HKBank,China CITIC Bank International,cncbinternational.com,www.cncbinternational.com

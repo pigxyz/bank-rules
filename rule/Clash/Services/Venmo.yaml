@@ -1,0 +1,3 @@
+# Services/Venmo | 1 rules
+payload:
+  - 'DOMAIN-SUFFIX,venmo.com'

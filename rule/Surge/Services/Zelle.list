@@ -1,0 +1,3 @@
+# Services/Zelle | 2 rules
+DOMAIN,www.zelle.com
+DOMAIN-SUFFIX,zellepay.com

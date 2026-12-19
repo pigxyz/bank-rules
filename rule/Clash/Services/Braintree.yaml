@@ -1,0 +1,6 @@
+# Services/Braintree | 4 rules
+payload:
+  - 'DOMAIN,api.braintreegateway.com'
+  - 'DOMAIN,gstatic.braintreegateway.com'
+  - 'DOMAIN,payments.braintree-api.com'
+  - 'DOMAIN,www.braintreegateway.com'

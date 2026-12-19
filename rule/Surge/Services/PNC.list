@@ -1,0 +1,3 @@
+# Services/PNC | 2 rules
+DOMAIN,participant.pncbenefitplus.com
+DOMAIN-SUFFIX,pnc.com

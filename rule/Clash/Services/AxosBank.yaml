@@ -1,0 +1,4 @@
+# Services/AxosBank | 2 rules
+payload:
+  - 'DOMAIN,images.axos.com'
+  - 'DOMAIN-SUFFIX,axosbank.com'

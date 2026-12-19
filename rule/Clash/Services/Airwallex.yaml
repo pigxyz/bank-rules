@@ -1,0 +1,3 @@
+# Services/Airwallex | 1 rules
+payload:
+  - 'DOMAIN-SUFFIX,airwallex.com'

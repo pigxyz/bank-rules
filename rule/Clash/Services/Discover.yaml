@@ -1,0 +1,4 @@
+# Services/Discover | 2 rules
+payload:
+  - 'DOMAIN,www.discovercard.com'
+  - 'DOMAIN-SUFFIX,discover.com'

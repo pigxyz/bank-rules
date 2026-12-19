@@ -1,0 +1,26 @@
+group,service,host,source
+USBank,Bank of America,www2.bac-assets.com,https://www.bankofamerica.com/
+USBank,Wells Fargo,c1.wfinterface.com,https://www.wellsfargo.com/
+USBank,Wells Fargo,www17.wellsfargomedia.com,https://www.wellsfargo.com/
+USBank,Wells Fargo,sites.wf.com,https://www.wellsfargo.com/
+USBank,Wells Fargo,getmoneyready.wf.com,https://www.wellsfargo.com/
+USBank,American Express,www.aexp-static.com,https://www.americanexpress.com/
+USBank,Axos Bank,images.axos.com,https://www.axosbank.com/
+USBank,Discover,www.discovercard.com,https://www.discover.com/
+USBank,PNC,participant.pncbenefitplus.com,https://www.pnc.com/
+USBank,Capital One,d6tizftlrpuof.cloudfront.net,https://www.capitalone.com/
+Payment,Wise,dq8dwmysp7hk1.cloudfront.net,https://wise.com/
+Payment,Wise,wise-app.sng.link,https://wise.com/
+Payment,Cash App,cash-f.squarecdn.com,https://cash.app/
+Payment,Zelle,www.zelle.com,https://www.zellepay.com/
+Payment,Remitly,remitly.onelink.me,https://www.remitly.com/
+Payment,Braintree,api.braintreegateway.com,https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses
+Payment,Braintree,www.braintreegateway.com,https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses
+Payment,Braintree,gstatic.braintreegateway.com,https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses
+Payment,Braintree,payments.braintree-api.com,https://developer.paypal.com/braintree/docs/reference/general/braintree-ip-addresses
+HKBank,ICBC Asia,myebankasia.icbc.com.cn,https://www.icbcasia.com/
+HKBank,ICBC Asia,corpebankasia.icbc.com.cn,https://www.icbcasia.com/
+HKBank,ZA Bank,bank-invest.za.group,https://bank.za.group/
+HKBank,ZA Bank,cdn.za.group,https://bank.za.group/
+HKBank,ZA Bank,cdn.zaticdn.com,https://bank.za.group/
+HKBank,ZA Bank,alicdn.zaticdn.com,https://bank.za.group/

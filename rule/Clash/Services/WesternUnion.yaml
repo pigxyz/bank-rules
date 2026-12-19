@@ -1,0 +1,3 @@
+# Services/WesternUnion | 1 rules
+payload:
+  - 'DOMAIN-SUFFIX,westernunion.com'

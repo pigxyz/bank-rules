@@ -1,0 +1,15 @@
+service,network
+PayPal,64.4.240.0/21
+PayPal,64.4.248.0/22
+PayPal,66.211.168.0/22
+PayPal,91.243.72.0/23
+PayPal,173.0.80.0/20
+PayPal,185.177.52.0/22
+PayPal,192.160.215.0/24
+PayPal,198.54.216.0/23
+Braintree,63.146.102.0/26
+Braintree,159.242.240.0/21
+Braintree,184.105.251.192/26
+Braintree,204.109.13.0/24
+Braintree,205.219.64.0/26
+Braintree,209.117.187.192/26

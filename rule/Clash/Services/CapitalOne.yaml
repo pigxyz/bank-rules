@@ -1,0 +1,4 @@
+# Services/CapitalOne | 2 rules
+payload:
+  - 'DOMAIN,d6tizftlrpuof.cloudfront.net'
+  - 'DOMAIN-SUFFIX,capitalone.com'

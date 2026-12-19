@@ -1,0 +1,7 @@
+# Services/WellsFargo | 5 rules
+payload:
+  - 'DOMAIN,c1.wfinterface.com'
+  - 'DOMAIN,getmoneyready.wf.com'
+  - 'DOMAIN,sites.wf.com'
+  - 'DOMAIN,www17.wellsfargomedia.com'
+  - 'DOMAIN-SUFFIX,wellsfargo.com'

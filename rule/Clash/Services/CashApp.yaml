@@ -1,0 +1,4 @@
+# Services/CashApp | 2 rules
+payload:
+  - 'DOMAIN,cash-f.squarecdn.com'
+  - 'DOMAIN-SUFFIX,cash.app'

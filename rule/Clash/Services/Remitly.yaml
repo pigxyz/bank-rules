@@ -1,0 +1,4 @@
+# Services/Remitly | 2 rules
+payload:
+  - 'DOMAIN,remitly.onelink.me'
+  - 'DOMAIN-SUFFIX,remitly.com'

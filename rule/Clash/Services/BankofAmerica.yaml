@@ -1,0 +1,4 @@
+# Services/BankofAmerica | 2 rules
+payload:
+  - 'DOMAIN,www2.bac-assets.com'
+  - 'DOMAIN-SUFFIX,bankofamerica.com'

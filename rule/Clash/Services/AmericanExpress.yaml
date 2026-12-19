@@ -1,0 +1,4 @@
+# Services/AmericanExpress | 2 rules
+payload:
+  - 'DOMAIN,www.aexp-static.com'
+  - 'DOMAIN-SUFFIX,americanexpress.com'
