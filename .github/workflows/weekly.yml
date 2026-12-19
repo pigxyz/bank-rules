@@ -1,0 +1,33 @@
+name: Weekly review
+on:
+  schedule:
+    - cron: '23 1 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bank-rules-review
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          python3 scripts/build.py --check
+          python3 scripts/test_rules.py
+          python3 scripts/test_review.py
+      - name: Compare sources and build candidate
+        run: python3 scripts/review.py
+      - name: Show report
+        if: always() && hashFiles('review/report.md') != ''
+        run: cat review/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always() && hashFiles('review/report.md') != ''
+        with:
+          name: bank-rules-review
+          path: review/
+          retention-days: 30
