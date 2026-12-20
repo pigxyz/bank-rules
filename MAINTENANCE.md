@@ -9,7 +9,7 @@
 ## 什么时候会更新
 
 - 每次推送和拉取请求都会检查生成结果、域名和 IP 匹配样例及周检异常处理。
-- 每周一 01:23 UTC（北京时间 09:23）计划运行一次 Weekly review。任务实际启动时间由 GitHub 调度。公开仓库连续 60 天没有活动时，定时任务可能被停用。详见 [GitHub 定时运行说明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。
+- 每周日 22:30 UTC（北京时间每周一 06:30）计划运行一次 Weekly review。任务实际启动时间由 GitHub 调度。公开仓库连续 60 天没有活动时，定时任务可能被停用。详见 [GitHub 定时运行说明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。
 - 每次周检生成 report.md。报告与可选的候选文件通过 Actions 附件提供，请在保留期内下载。工作流请求保留 30 天。没有变更时不会创建空提交。
 - 审核后的改动合并到订阅指向的分支时，正式规则才会改变。客户端何时取得更新取决于各自刷新设置。
 
